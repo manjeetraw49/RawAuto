@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-label="RawAuto — Autonomous YouTube Shorts Pipeline">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#27272A"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="960" height="240" rx="12" fill="#09090B"/>
+  <rect width="960" height="240" rx="12" fill="url(#dots)" opacity="0.7"/>
+  <rect x="0.5" y="0.5" width="959" height="239" rx="11.5" fill="none" stroke="#27272A" stroke-width="1"/>
+
+  <!-- Viewfinder / Frame Registration Marks -->
+  <g stroke="#3F3F46" stroke-width="1.25" fill="none">
+    <path d="M 20 34 L 20 20 L 34 20"/>
+    <path d="M 926 20 L 940 20 L 940 34"/>
+    <path d="M 20 206 L 20 220 L 34 220"/>
+    <path d="M 926 220 L 940 220 L 940 206"/>
+  </g>
+
+  <!-- Top Metadata Bar -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#71717A" letter-spacing="0.08em">
+    <text x="48" y="44">RAWAUTO // SHORTS AUTOMATION</text>
+    <circle cx="852" cy="40" r="3.5" fill="#FF5A1F">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <text x="863" y="44" fill="#A1A1AA">PIPELINE</text>
+  </g>
+
+  <!-- Brand Mark + Wordmark -->
+  <g transform="translate(48, 72)">
+    <!-- Geometric Frame / Play Mark -->
+    <rect x="0" y="0" width="52" height="52" rx="10" fill="#18181B" stroke="#27272A" stroke-width="1.25"/>
+    <rect x="6" y="6" width="40" height="40" rx="6" fill="none" stroke="#FF5A1F" stroke-width="1.5" stroke-dasharray="10 4 4 4">
+      <animate attributeName="stroke-dashoffset" from="0" to="-36" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <polygon points="22,18 22,34 36,26" fill="#F4F4F5"/>
+
+    <!-- Title & Subtitle -->
+    <text x="72" y="27" fill="#FAFAFA" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.03em">
+      RawAuto
+    </text>
+    <text x="73" y="50" fill="#A1A1AA" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">
+      End-to-end YouTube Shorts research, scripting, rendering, and analytics loop.
+    </text>
+  </g>
+
+  <!-- Hairline Divider -->
+  <line x1="48" y1="152" x2="912" y2="152" stroke="#18181B" stroke-width="1"/>
+  <line x1="48" y1="153" x2="912" y2="153" stroke="#27272A" stroke-width="1"/>
+
+  <!-- Pipeline Stages Rail -->
+  <g transform="translate(48, 174)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    <!-- Base Connector Line + Traveling Signal -->
+    <line x1="40" y1="16" x2="824" y2="16" stroke="#27272A" stroke-width="1"/>
+    <line x1="40" y1="16" x2="824" y2="16" stroke="#FF5A1F" stroke-width="1.5" stroke-dasharray="28 756" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" from="28" to="-756" dur="4.5s" repeatCount="indefinite"/>
+    </line>
+
+    <!-- Stage 01 -->
+    <g transform="translate(0, 0)">
+      <rect width="144" height="32" rx="6" fill="#111114" stroke="#27272A">
+        <animate attributeName="stroke" values="#FF5A1F;#27272A;#27272A;#27272A;#27272A;#FF5A1F" keyTimes="0;0.2;0.4;0.6;0.8;1" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="12" y="20" fill="#FF5A1F" font-weight="700">01</text>
+      <text x="34" y="20" fill="#E4E4E7">RESEARCH</text>
+    </g>
+
+    <!-- Stage 02 -->
+    <g transform="translate(180, 0)">
+      <rect width="144" height="32" rx="6" fill="#111114" stroke="#27272A">
+        <animate attributeName="stroke" values="#27272A;#FF5A1F;#27272A;#27272A;#27272A;#27272A" keyTimes="0;0.2;0.4;0.6;0.8;1" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="12" y="20" fill="#FF5A1F" font-weight="700">02</text>
+      <text x="34" y="20" fill="#E4E4E7">SCRIPT + QA</text>
+    </g>
+
+    <!-- Stage 03 -->
+    <g transform="translate(360, 0)">
+      <rect width="144" height="32" rx="6" fill="#111114" stroke="#27272A">
+        <animate attributeName="stroke" values="#27272A;#27272A;#FF5A1F;#27272A;#27272A;#27272A" keyTimes="0;0.2;0.4;0.6;0.8;1" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="12" y="20" fill="#FF5A1F" font-weight="700">03</text>
+      <text x="34" y="20" fill="#E4E4E7">VIDEO RENDER</text>
+    </g>
+
+    <!-- Stage 04 -->
+    <g transform="translate(540, 0)">
+      <rect width="144" height="32" rx="6" fill="#111114" stroke="#27272A">
+        <animate attributeName="stroke" values="#27272A;#27272A;#27272A;#FF5A1F;#27272A;#27272A" keyTimes="0;0.2;0.4;0.6;0.8;1" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="12" y="20" fill="#FF5A1F" font-weight="700">04</text>
+      <text x="34" y="20" fill="#E4E4E7">APPROVAL</text>
+    </g>
+
+    <!-- Stage 05 -->
+    <g transform="translate(720, 0)">
+      <rect width="144" height="32" rx="6" fill="#111114" stroke="#27272A">
+        <animate attributeName="stroke" values="#27272A;#27272A;#27272A;#27272A;#FF5A1F;#27272A" keyTimes="0;0.2;0.4;0.6;0.8;1" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="12" y="20" fill="#FF5A1F" font-weight="700">05</text>
+      <text x="34" y="20" fill="#E4E4E7">PUBLISH</text>
+    </g>
+  </g>
+</svg>
